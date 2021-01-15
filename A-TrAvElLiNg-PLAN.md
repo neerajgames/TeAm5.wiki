@@ -1,6 +1,6 @@
 # Hello everyone 
-## lets plan for a trip tomorrow 
-By, #we_love_travelling 
+## we are going for a trip tomorrow 
+Presented By, #we_love_travelling 
 
 The plan is of 6 days and 5 nights 
 
@@ -22,7 +22,8 @@ TO
 [LEH AND LADAKH](https://static.toiimg.com/thumb/msid-48262604,width-748,height-499,resizemode=4,imgsize-179958/.jpg)
 [JAMMU](https://cdn.dnaindia.com/sites/default/files/styles/full/public/2020/07/12/913181-tourism-photo.jpg)
 [GOA](https://static.toiimg.com/thumb/34117654/The-top-attractions-in-Goa.jpg?width=1200&height=900)
+[JAIPUR](https://www.oyorooms.com/travel-guide/wp-content/uploads/2019/01/shutterstock_1094301143.jpg)
+[ASSAM](https://imgcld.yatra.com/ytimages/image/upload/v1517482087/AdvNation/ANN_DES71/ann_top_Assam_c49hzx.jpg)
 
+![](https://previews.123rf.com/images/topvectors/topvectors1606/topvectors160600206/57999520-travel-time-logo-with-famous-buildings-world-capitals-symbolic-buildings-around-the-text-flat-illust.jpg)
 
-
- 
