@@ -29,3 +29,13 @@ TO
 
 # THE SPECIAL GUY JOINING US IS 🤴KING KOLI!!!
 ![koli](https://github.com/neerajgames/TeAm5/blob/main/6%20pack%20koli.png)
+
+## NAME OF PARTICIPANTS
+
+|sl.no.|Name|Age|
+|------|----|---|
+|1|Karan|21|
+|2|Sai|20|
+|3|Krishna|22|
+|4|Sachin|18|
+
