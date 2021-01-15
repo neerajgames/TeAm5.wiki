@@ -20,6 +20,9 @@ TO
 1. JAIPUR
 
 [LEH AND LADAKH](https://static.toiimg.com/thumb/msid-48262604,width-748,height-499,resizemode=4,imgsize-179958/.jpg)
+[JAMMU](https://cdn.dnaindia.com/sites/default/files/styles/full/public/2020/07/12/913181-tourism-photo.jpg)
+[GOA](https://static.toiimg.com/thumb/34117654/The-top-attractions-in-Goa.jpg?width=1200&height=900)
+
 
 
  
