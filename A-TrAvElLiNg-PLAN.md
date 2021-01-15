@@ -19,5 +19,5 @@ TO
 1. ASSAM
 1. JAIPUR
 
-[LEH LADAKH](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftimesofindia.indiatimes.com%2Ftravel%2Fdestinations%2Fleh-ladakh-in-pictures%2Fphotostory%2F48262592.cms&psig=AOvVaw27lckfNi_34XeYtIO6qupE&ust=1610788361276000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMDf6LHMne4CFQAAAAAdAAAAABAD)
+[LEH AND LADAKH](https://www.google.com/search?q=leh+ladakh+images&rlz=1C1CHBF_enIN913IN913&sxsrf=ALeKk01UR17CVupWi6eX9P3L42HJzUwVmw:1610701547965&tbm=isch&source=iu&ictx=1&fir=KZ_4cbwsIGtMqM%252CN26uy0oqD8zdQM%252C_&vet=1&usg=AI4_-kSTjxACkei5tCztTdkwIMvjQDM2DA&sa=X&ved=2ahUKEwjs5Ovsyp3uAhUtzjgGHcFLD7UQ9QF6BAgPEAE&biw=1536&bih=762#imgrc=KZ_4cbwsIGtMqM)
  
